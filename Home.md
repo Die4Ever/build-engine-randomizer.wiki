@@ -18,7 +18,7 @@ For Ion Fury you can also use EDuke32, which allows you to enable the "Use Rando
 
 ## Shadow Warrior
 
-You can get Shadow Warrior for free on [Steam](https://store.steampowered.com/app/238070/Shadow_Warrior_Classic_1997/) or [GOG](https://www.gog.com/game/shadow_warrior_complete). You can also get the Redux edition from [Steam](https://store.steampowered.com/app/225160/Shadow_Warrior_Classic_Redux/), [GOG](https://www.gog.com/game/shadow_warrior_classic_redux), or check [IsThereAnyDeal](https://isthereanydeal.com/game/shadowwarriorclassicredux/info/).
+You can get Shadow Warrior for free on [Steam](https://store.steampowered.com/app/238070/Shadow_Warrior_Classic_1997/) or [GOG](https://www.gog.com/game/shadow_warrior_complete). You can also get the Redux edition from [Steam](https://store.steampowered.com/app/225160/Shadow_Warrior_Classic_Redux/), [GOG](https://www.gog.com/game/shadow_warrior_classic_redux), or check [IsThereAnyDeal](https://isthereanydeal.com/game/shadowwarriorclassicredux/info/). (I don't know any advantage to buying this instead of using the free version along with voidsw).
 
 For Shadow Warrior, use [`voidsw.exe` from that same download as EDuke32](https://dukeworld.com/eduke32/eduke32_current.zip) (it's in the zip file). 
 
