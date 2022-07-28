@@ -14,7 +14,7 @@ For Duke Nukem 3D, I suggest using [EDuke32](https://dukeworld.com/eduke32/eduke
 
 You can buy Ion Fury from [Steam](https://store.steampowered.com/app/562860/Ion_Fury/), [GOG](https://www.gog.com/game/ion_fury), [Humble Bundle](https://www.humblebundle.com/store/ion-fury), or check [IsThereAnyDeal](https://isthereanydeal.com/game/ionfury/info/).
 
-For Ion Fury you can also use EDuke32, which allows you to enable the "Use Randomizer Folder" option inside the Randomizer window, and then in EDuke32 set "Custom game content directory" to "Randomizer".
+For Ion Fury you can also use [EDuke32](https://dukeworld.com/eduke32/eduke32_current.zip), which allows you to enable the "Use Randomizer Folder" option inside the Randomizer window, and then in EDuke32 set "Custom game content directory" to "Randomizer".
 
 ## Shadow Warrior
 
