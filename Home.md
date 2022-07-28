@@ -14,24 +14,24 @@ For Duke Nukem 3D, I suggest using [EDuke32](https://dukeworld.com/eduke32/eduke
 
 ## Ion Fury
 
-You can buy Ion Fury from [Steam](https://store.steampowered.com/app/562860/Ion_Fury/), [GOG](https://www.gog.com/game/ion_fury), [Humble Bundle](https://www.humblebundle.com/store/ion-fury), or check [IsThereAnyDeal]().
+You can buy Ion Fury from [Steam](https://store.steampowered.com/app/562860/Ion_Fury/), [GOG](https://www.gog.com/game/ion_fury), [Humble Bundle](https://www.humblebundle.com/store/ion-fury), or check [IsThereAnyDeal](https://isthereanydeal.com/game/ionfury/info/).
 
 For Ion Fury you can also use EDuke32, which allows you to enable the "Use Randomizer Folder" option inside the Randomizer window, and then in EDuke32 set "Custom game content directory" to "Randomizer".
 
 ## Shadow Warrior
 
-You can get Shadow Warrior for free on [Steam](https://store.steampowered.com/app/238070/Shadow_Warrior_Classic_1997/) or [GOG](https://www.gog.com/game/shadow_warrior_complete). You can also get the Redux edition from [Steam](https://store.steampowered.com/app/225160/Shadow_Warrior_Classic_Redux/), [GOG](https://www.gog.com/game/shadow_warrior_classic_redux), or check [IsThereAnyDeal]().
+You can get Shadow Warrior for free on [Steam](https://store.steampowered.com/app/238070/Shadow_Warrior_Classic_1997/) or [GOG](https://www.gog.com/game/shadow_warrior_complete). You can also get the Redux edition from [Steam](https://store.steampowered.com/app/225160/Shadow_Warrior_Classic_Redux/), [GOG](https://www.gog.com/game/shadow_warrior_classic_redux), or check [IsThereAnyDeal](https://isthereanydeal.com/game/shadowwarriorclassicredux/info/).
 
 For Shadow Warrior, use [`voidsw.exe` from that same download as EDuke32](https://dukeworld.com/eduke32/eduke32_current.zip) (it's in the zip file). 
 
 ## Blood
 
-You can buy Blood from [Steam](https://store.steampowered.com/app/1010750/Blood_Fresh_Supply/), [GOG](https://www.gog.com/game/blood_fresh_supply), [Humble Bundle](https://www.humblebundle.com/store/blood-fresh-supply), or check [IsThereAnyDeal]().
+You can buy Blood from [Steam](https://store.steampowered.com/app/1010750/Blood_Fresh_Supply/), [GOG](https://www.gog.com/game/blood_fresh_supply), [Humble Bundle](https://www.humblebundle.com/store/blood-fresh-supply), or check [IsThereAnyDeal](https://isthereanydeal.com/game/bloodfreshsupply/info/).
 
 For Blood, I suggest using [NBlood](https://lerppu.net/wannabethesis/nblood/20220613-13229/nblood_win64_20220613-13229.zip) to run it. NBlood has an option for "Custom game content directory", in this dropdown select "Randomizer".
 
 ## PowerSlave / Exhumed
 
-For PowerSlave, you need the old Build Engine version of the game, not the newer rerelease. You can buy it from [Steam](https://store.steampowered.com/app/1260020/PowerSlave_DOS_Classic_Edition/), [GOG](https://www.gog.com/game/powerslave), or check [IsThereAnyDeal]().
+For PowerSlave, you need the old Build Engine version of the game, not the newer rerelease. You can buy it from [Steam](https://store.steampowered.com/app/1260020/PowerSlave_DOS_Classic_Edition/) or [GOG](https://www.gog.com/game/powerslave).
 
 For PowerSlave (aka Exhumed) I suggest [PCExhumed](https://lerppu.net/wannabethesis/pcexhumed/20220613-13229/pcexhumed_win64_20220613-13229.zip) to run it. PCExhumed has an option for "Custom game content directory", in this dropdown select "Randomizer". You can get [the shareware demo here](https://dukeworld.com/2001-current/rtcm/powerslave-shareware/pwrslavesw.zip). This will not work with the Night Dive Studios 2022 release titled "PowerSlave Exhumed", as that is not based on the Build Engine.
