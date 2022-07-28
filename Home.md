@@ -1,6 +1,4 @@
-Welcome to the build-engine-randomizer wiki!
-
-# Where to get the games needed for the Randomizer?
+# Where can I get the games needed for the Randomizer?
 
 ## Duke Nukem 3D
 
