@@ -32,6 +32,6 @@ For Blood, I suggest using [NBlood](https://lerppu.net/wannabethesis/nblood/2022
 
 ## PowerSlave / Exhumed
 
-You can buy PowerSlave from [Steam](), [GOG](), or [Humble Bundle]().
+For PowerSlave, you need the old Build Engine version of the game, not the newer rerelease. You can buy it from [Steam](https://store.steampowered.com/app/1260020/PowerSlave_DOS_Classic_Edition/) or [GOG](https://www.gog.com/game/powerslave)
 
 For PowerSlave (aka Exhumed) I suggest [PCExhumed](https://lerppu.net/wannabethesis/pcexhumed/20220613-13229/pcexhumed_win64_20220613-13229.zip) to run it. PCExhumed has an option for "Custom game content directory", in this dropdown select "Randomizer". You can get [the shareware demo here](https://dukeworld.com/2001-current/rtcm/powerslave-shareware/pwrslavesw.zip). This will not work with the Night Dive Studios 2022 release titled "PowerSlave Exhumed", as that is not based on the Build Engine.
