@@ -37,3 +37,7 @@ For PowerSlave (aka Exhumed) I suggest [PCExhumed](https://lerppu.net/wannabethe
 # How can I contribute?
 
 The best way to help out would be to improve the game definitions, or even add more games. Check out the [BuildGames folder](https://github.com/Die4Ever/build-engine-randomizer/tree/main/BuildGames) for examples.
+
+# Where can I chat about this project?
+
+Join our Discord! https://discord.gg/QwjnYWhKsY
