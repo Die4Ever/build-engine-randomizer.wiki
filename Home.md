@@ -34,6 +34,10 @@ For PowerSlave, you need the old Build Engine version of the game, not the newer
 
 For PowerSlave (aka Exhumed) I suggest [PCExhumed](https://lerppu.net/wannabethesis/pcexhumed/20220613-13229/pcexhumed_win64_20220613-13229.zip) to run it. PCExhumed has an option for "Custom game content directory", in this dropdown select "Randomizer". This will not work with the Night Dive Studios 2022 release titled "PowerSlave Exhumed", as that is not based on the Build Engine.
 
+## A.W.O.L.
+
+[A.W.O.L. is free on Steam!](https://store.steampowered.com/app/1740150/AWOL/) However the Randomizer only has very basic support for it so it's not really playable right now. If you want to help make this Randomization playable [you can help out by filling in sprite ID numbers and CON file info here](https://github.com/Die4Ever/build-engine-randomizer/blob/main/BuildGames/OtherGames.py), you can [use Duke 3D as an example](https://github.com/Die4Ever/build-engine-randomizer/blob/main/BuildGames/Duke3d.py).
+
 # How can I contribute?
 
 The best way to help out would be to improve the game definitions, or even add more games. Check out the [BuildGames folder](https://github.com/Die4Ever/build-engine-randomizer/tree/main/BuildGames) for examples.
