@@ -1,6 +1,36 @@
 # How to use?
 
-Download build-engine-randomizer.exe from [the Assets section on the Releases page](https://github.com/Die4Ever/build-engine-randomizer/releases). Run it, point it to the game's GRP file, choose your settings, and click Randomize! Make sure you have a backup of your game files first just in case. Put eduke32.exe/nblood.exe/etc into the game's folder. In eDuke32/etc you choose the Randomizer folder for "Custom game content directory", and then you can just play the game as normal, choose which episode and which difficulty, and it will automatically use the new map files. You do NOT select "USER MAP" in the game menus.
+Download build-engine-randomizer.exe from [the Assets section on the Releases page](https://github.com/Die4Ever/build-engine-randomizer/releases). Run it, point it to the game's GRP file, choose your settings, and click Randomize! Make sure you have a backup of your game files first just in case. Put eduke32.exe/nblood.exe/etc into the game's folder. On Windows the Randomizer will generate a bat file for you to play, and then you can just play the game as normal, choose which episode and which difficulty, and it will automatically use the new map files. You do NOT select "USER MAP" in the game menus.
+
+## If you don't get a bat file or if you want to run manually:
+
+This will depend on the game, the Output Method you select in the Randomizer, and what source port you're using.
+
+<details>
+<summary>GRP File Output</summary>
+This creates a GRP file dependent on the original, with a grpinfo file. eDuke32 (and variants) will detect this if you put the eduke32.exe file in the same folder and then it will show up in the launcher list of games. 
+
+![image](https://user-images.githubusercontent.com/30947252/223001897-5619dd53-ed1b-4d16-abd7-c1cff2947c98.png)
+</details>
+
+<details>
+<summary>Randomizer Folder Output</summary>
+This creates a "Randomizer" folder in the game with all the randomized files in it. For eDuke32 (and variants) you choose this in the "Custom game content directory"
+
+![image](https://user-images.githubusercontent.com/30947252/223002129-791502f5-0cfb-4d67-afc7-abb4c7476cc9.png)
+</details>
+
+<details>
+<summary>Simple Output</summary>
+This will just put the randomized files straight into the game directory. This is not recommended, but it should work with most source ports and it might also work with the original DOS versions.
+</details>
+
+<details>
+<summary>Full GRP File</summary>
+This creates a GRP file with everything in it so it doesn't have a dependency on the original file. This is generally not needed, but it might work with the DOS versions.
+
+![image](https://user-images.githubusercontent.com/30947252/223002557-ea7b24d9-d8a6-4d53-a9ca-832cebc60ee8.png)
+</details>
 
 # Where can I get the games needed for the Randomizer?
 
